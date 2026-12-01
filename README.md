@@ -8,7 +8,8 @@ lost devices to discovery, tracking, and physical theft.
 
 🌐 Project page: [wands-hkust.github.io/Snatcher](https://wands-hkust.github.io/Snatcher/) &nbsp;·&nbsp;
 📖 Paper: [ACM Digital Library](https://doi.org/10.1145/3830454.3832734) &nbsp;·&nbsp;
-📄 Full appendix: [`doc/Snatcher_AE.pdf`](./doc/Snatcher_AE.pdf) &nbsp;·&nbsp;
+🖥️ Slides: [CCS 2026 presentation](./docs/assets/Snatcher_CCS_2026_Slides.pdf) &nbsp;·&nbsp;
+📄 Full appendix: [Artifact Evaluation appendix](./docs/assets/Snatcher_Artifact_Appendix.pdf) &nbsp;·&nbsp;
 📦 Archive: [Zenodo (concept DOI — always the latest version)](https://doi.org/10.5281/zenodo.20693210) &nbsp;·&nbsp;
 🎬 Demo: [English video demo (58 s)](./docs/assets/snatcher-level1-demo.mp4)
 
