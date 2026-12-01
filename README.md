@@ -1,12 +1,13 @@
 # Snatcher 🛡️
 
-Artifact for the paper *"Snatcher: Apple Find My Network Exposes Your Lost
-Devices To Strangers"* (ACM CCS 2026). Snatcher is an Android-based attack-and-analysis
+Artifact for the paper [*"Snatcher: Apple Find My Network Exposes Your Lost
+Devices To Strangers"*](https://doi.org/10.1145/3830454.3832734) (ACM CCS 2026). Snatcher is an Android-based attack-and-analysis
 framework that shows how insecure BLE advertisements, unauthenticated acoustic
 triggers, and slow MAC-address randomization in Apple's Find My network expose
 lost devices to discovery, tracking, and physical theft.
 
 🌐 Project page: [wands-hkust.github.io/Snatcher](https://wands-hkust.github.io/Snatcher/) &nbsp;·&nbsp;
+📖 Paper: [ACM Digital Library](https://doi.org/10.1145/3830454.3832734) &nbsp;·&nbsp;
 📄 Full appendix: [`doc/Snatcher_AE.pdf`](./doc/Snatcher_AE.pdf) &nbsp;·&nbsp;
 📦 Archive: [Zenodo (concept DOI — always the latest version)](https://doi.org/10.5281/zenodo.20693210) &nbsp;·&nbsp;
 🎬 Demo: [English video demo (58 s)](./docs/assets/snatcher-level1-demo.mp4)
@@ -220,20 +221,25 @@ reproduction validates those algorithms offline.
 
 ## How to cite / archive
 
-Please cite the paper — [arXiv:2606.21067](https://arxiv.org/abs/2606.21067) (to appear
-in the Proceedings of ACM CCS 2026):
+Please cite the published [ACM CCS 2026 paper](https://doi.org/10.1145/3830454.3832734).
+The [arXiv preprint](https://arxiv.org/abs/2606.21067) remains available separately.
 
 ```bibtex
-@misc{ren2026snatcher,
-  title         = {Snatcher: Apple Find My Network Exposes Your Lost Devices To Strangers},
-  author        = {Zhenyu Ren and Yanbo Zhang and Boya Liu and Mo Li},
-  year          = {2026},
-  eprint        = {2606.21067},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CR},
-  doi           = {10.48550/arXiv.2606.21067},
-  url           = {https://arxiv.org/abs/2606.21067},
-  note          = {To appear in Proc. ACM CCS 2026}
+@inproceedings{ren2026snatcher,
+  author    = {Ren, Zhenyu and Zhang, Yanbo and Liu, Boya and Li, Mo},
+  title     = {Snatcher: Apple Find My Network Exposes Your Lost Devices To Strangers},
+  year      = {2026},
+  isbn      = {9798400728716},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  url       = {https://doi.org/10.1145/3830454.3832734},
+  doi       = {10.1145/3830454.3832734},
+  booktitle = {Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security},
+  pages     = {852--866},
+  numpages  = {15},
+  keywords  = {find my network, physical security, bluetooth low energy (BLE)},
+  location  = {The Hague, Netherlands},
+  series    = {CCS '26}
 }
 ```
 
